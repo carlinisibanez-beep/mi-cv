@@ -1,54 +1,258 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mi CV — Plantilla</title>
-  <link rel="stylesheet" href="style/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Carlos Ibáñez Baztán | Portfolio</title>
+
+    <link rel="stylesheet" href="style/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
+
 <body>
-  <main class="cv">
-    <header class="cv-header">
-      <img
-        class="cv-photo"
-        src="img/profile.jpg"
-        alt="Foto de perfil"
-        width="140"
-        height="140"
-      >
-      <div class="cv-intro">
-        <h1>Carlos Ibáñez Baztán</h1>
-        <p class="cv-role">Estudiante de Ingeniería Informática · UPNA</p>
-        <p class="cv-bio">
-          informático estudiante  con 2 años de experiencia en el sector de la informatica laboral, especializado/a en C y python . Apasionado/a por la informatica, con un historial comprobado en Matemáticas II . Busco aportar un nuevo punto de vista en cualquier empresa.
-        </p>
-        <p class="cv-email">
-          <a class =" btn -contact"href =" mailto:ibanez.180488@e.unavarra.es" >
-            Contactame
-          </a >
-        </p>
-      </div>
-    </header>
 
-    <section class="cv-section">
-      <h2>Formación</h2>
-      <ul>
-        <li>
-          <strong>Grado en Ingeniería Informática</strong> Universidad Pública
-          de Navarra (UPNA) y bachillerato en Tafalla
-        </li>
-      </ul>
-    </section>
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
 
-    <section class="cv-section">
-      <h2>Habilidades</h2>
-      <ul>
-        <li>HTML y CSS</li>
-        <li>Git (control de versiones)</li>
-        <li>Programación
-            C</li>
-      </ul>
-    </section>
-  </main>
+    <main class="cv">
+
+        <header class="cv-header">
+
+            <div class="photo-container">
+                <img src="img/profile.jpg" alt="Foto de Carlos" class="cv-photo">
+                <span class="online-dot"></span>
+            </div>
+
+            <div class="cv-intro">
+
+                <span class="tag">
+                    <span class="tag-dot"></span>
+                    ESTUDIANTE DE INFORMÁTICA
+                </span>
+
+                <h1>
+                    Carlos Ibáñez
+                    <span>Baztán</span>
+                </h1>
+
+                <p class="cv-role">
+                    Ingeniería Informática <span>·</span> UPNA
+                </p>
+
+                <p class="cv-bio">
+                    Estudiante de Ingeniería Informática con conocimientos
+                    de programación en C y Python. Apasionado por la tecnología,
+                    la resolución de problemas y el desarrollo de soluciones
+                    innovadoras. Siempre buscando nuevos retos y oportunidades
+                    para seguir creciendo.
+                </p>
+
+                <div class="header-actions">
+
+                    <a class="btn-contact"
+                       href="mailto:ibanez.180488@e.unavarra.es">
+                        ✉ Contactar conmigo
+                    </a>
+
+                    <span class="availability">
+                        <span></span> Disponible para oportunidades
+                    </span>
+
+                </div>
+
+            </div>
+        </header>
+
+
+        <div class="cv-content">
+
+            <section class="cv-section">
+
+                <div class="section-title">
+                    <span class="section-number">01</span>
+                    <h2>Formación académica</h2>
+                    <span class="section-line"></span>
+                </div>
+
+                <div class="timeline">
+
+                    <button class="timeline-item popup-trigger"
+                        data-title="Grado en Ingeniería Informática"
+                        data-description="Universidad Pública de Navarra (UPNA). Formación universitaria centrada en programación, algoritmos, matemáticas y tecnologías informáticas.">
+
+                        <span class="timeline-dot"></span>
+
+                        <div>
+                            <h3>Grado en Ingeniería Informática</h3>
+                            <p class="institution">Universidad Pública de Navarra · UPNA</p>
+                            <p class="description">
+                                Formación en programación, algoritmos y tecnologías.
+                            </p>
+                        </div>
+
+                        <span class="card-arrow">↗</span>
+                    </button>
+
+                    <button class="timeline-item popup-trigger"
+                        data-title="Bachillerato"
+                        data-description="Estudios de Bachillerato realizados en Tafalla, como preparación para el acceso a la universidad.">
+
+                        <span class="timeline-dot"></span>
+
+                        <div>
+                            <h3>Bachillerato</h3>
+                            <p class="institution">Tafalla</p>
+                            <p class="description">
+                                Formación académica previa a la universidad.
+                            </p>
+                        </div>
+
+                        <span class="card-arrow">↗</span>
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <section class="cv-section">
+
+                <div class="section-title">
+                    <span class="section-number">02</span>
+                    <h2>Habilidades técnicas</h2>
+                    <span class="section-line"></span>
+                </div>
+
+                <div class="skills-grid">
+
+                    <button class="skill-card popup-trigger"
+                        data-title="HTML y CSS"
+                        data-description="Conocimientos de desarrollo web, estructura de páginas, estilos, diseño visual y creación de interfaces adaptables.">
+
+                        <span class="skill-icon">&lt;/&gt;</span>
+                        <h3>HTML y CSS</h3>
+                        <p>Desarrollo web y diseño de interfaces.</p>
+                        <span class="skill-footer">Ver detalles ↗</span>
+                    </button>
+
+                    <button class="skill-card popup-trigger"
+                        data-title="Programación en C"
+                        data-description="Conocimientos de programación en C, estructuras de control, variables, funciones y resolución de problemas mediante algoritmos.">
+
+                        <span class="skill-icon">C</span>
+                        <h3>Lenguaje C</h3>
+                        <p>Programación y resolución de problemas.</p>
+                        <span class="skill-footer">Ver detalles ↗</span>
+                    </button>
+
+                    <button class="skill-card popup-trigger"
+                        data-title="Python"
+                        data-description="Conocimientos de programación con Python, desarrollo de pequeños programas y aplicación de conceptos fundamentales de programación.">
+
+                        <span class="skill-icon">Py</span>
+                        <h3>Python</h3>
+                        <p>Programación y automatización.</p>
+                        <span class="skill-footer">Ver detalles ↗</span>
+                    </button>
+
+                    <button class="skill-card popup-trigger"
+                        data-title="Git"
+                        data-description="Conocimientos de control de versiones mediante Git para gestionar cambios y mantener organizados los proyectos de programación.">
+
+                        <span class="skill-icon">⌘</span>
+                        <h3>Git</h3>
+                        <p>Control de versiones y proyectos.</p>
+                        <span class="skill-footer">Ver detalles ↗</span>
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <section class="cv-section">
+
+                <div class="section-title">
+                    <span class="section-number">03</span>
+                    <h2>Perfil profesional</h2>
+                    <span class="section-line"></span>
+                </div>
+
+                <button class="profile-card popup-trigger"
+                    data-title="Sobre mí"
+                    data-description="Me considero una persona con interés por la tecnología, capacidad de aprendizaje y motivación para afrontar nuevos retos. Busco oportunidades donde desarrollar mis conocimientos, colaborar en proyectos y crecer profesionalmente dentro del mundo de la informática.">
+
+                    <span class="profile-icon">✦</span>
+
+                    <div>
+                        <h3>Un poco más sobre mí</h3>
+                        <p>
+                            Motivación, aprendizaje continuo y pasión por
+                            el mundo de la informática.
+                        </p>
+                    </div>
+
+                    <span class="card-arrow">↗</span>
+
+                </button>
+
+            </section>
+
+        </div>
+
+
+        <footer class="cv-footer">
+
+            <p>CARLOS IBÁÑEZ BAZTÁN</p>
+
+            <a href="mailto:ibanez.180488@e.unavarra.es">
+                ibanez.180488@e.unavarra.es
+            </a>
+
+            <span>PORTFOLIO PERSONAL · 2026</span>
+
+        </footer>
+
+    </main>
+
+
+    <div class="modal-overlay" id="modal">
+
+        <div class="modal-box">
+
+            <button class="modal-close" id="closeModal"
+                aria-label="Cerrar ventana">
+                ×
+            </button>
+
+            <div class="modal-decoration">✦</div>
+
+            <span class="modal-label">INFORMACIÓN</span>
+
+            <h2 id="modalTitle">Título</h2>
+
+            <div class="modal-divider"></div>
+
+            <p id="modalDescription">
+                Descripción de la sección.
+            </p>
+
+            <button class="modal-button" id="modalButton">
+                Entendido
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="js/script.js"></script>
+
 </body>
 </html>
